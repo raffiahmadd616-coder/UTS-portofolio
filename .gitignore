@@ -1,0 +1,19 @@
+# Sistem Operasi
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File sementara & log
+*.log
+*.tmp

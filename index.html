@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio resmi Rafi Ahmad Karunianto, pengembang perangkat lunak berfokus pada arsitektur web performa tinggi, aksesibilitas semantik, dan sistem terstruktur.">
+  <title>Rafi Ahmad Karunianto | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+  <a href="#main" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-link" aria-label="Rafi Ahmad Karunianto, beranda">
+        <span class="brand-symbol" aria-hidden="true">RK</span>
+        <span>Rafi Ahmad Karunianto</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Buka navigasi menu">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#project" class="nav-link">Project</a></li>
+          <li><a href="#study" class="nav-link">Study</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <h1 id="hero-title" class="hero-title">Rafi Ahmad Karunianto</h1>
+          <p class="hero-desc lead">
+            Saya baru kali ini mengenal dunia coding dikampus ini sebelumnya belum pernah mengatuhia apa apa.
+          </p>
+
+          <div class="btn-group">
+            <a href="#project" class="btn btn-primary">Lihat Proyek Terpilih</a>
+            <a href="#contact" class="btn btn-secondary">Hubungi Langsung</a>
+          </div>
+
+          <dl class="hero-specs">
+            <div class="spec-item">
+              <dt class="spec-key">Fokus</dt>
+              <dd class="spec-val">Sistem Web</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-key">Peran</dt>
+              <dd class="spec-val">Software Engineer</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-key">Domisili</dt>
+              <dd class="spec-val">Sleman, Yogyakarta, Indonesia</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-key">Zona Waktu</dt>
+              <dd class="spec-val"><time datetime="UTC+07:00">Waktu Indonesia Barat (utc+7)</time></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-summary">
+          <h2 id="about-title">Tentang Saya</h2>
+          <p>
+            Saya Rafi Ahmad Karunianto, mahasiswa Universitas Nahdlatul Ulama (UNU) Yogyakarta. Saat ini saya sedang belajar pengembangan perangkat lunak.
+          </p>
+        </div>
+
+        <div class="panels-stack">
+          <article class="panel">
+            <h3>Perjalanan Diri</h3>
+            <p>
+              Saya mulai tertarik karena penasaran dengan cara kerja sebuah website di balik layar. Dari rasa penasaran itu, belajar sedikit demi sedikit, mencoba membuat hal-hal kecil.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Prinsip Kerja</h3>
+            <p>
+              Saya percaya solusi yang sederhana biasanya yang paling bisa diandalkan. Saya berusaha teliti, mau menerima masukan maupun saran, dan terbuka untuk belajar dari siapa saja.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Minat Personal</h3>
+            <p>
+              Saya sedang belajar, dan mencoba hal baru di dunia teknologi, mulai dari membuat website sederhana sampai mengenal alat-alat yang belum pernah saya pakai.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="section section-project" aria-labelledby="project-title">
+      <div class="container">
+        <header class="section-head project-toolbar">
+          <div>
+            <h2 id="project-title">Karya Terpilih dan Implementasi Sistem</h2>
+            <p>Implementasi berfokus performa dan standar.</p>
+          </div>
+
+          <div class="filter-group" role="toolbar" aria-label="Saring kategori proyek">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Portofolio</button>
+            <button type="button" class="filter-btn" data-filter="praktikum" aria-pressed="false">Praktikum</button>
+          </div>
+        </header>
+
+        <div class="projects-container" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <div>
+              <div class="project-meta-row">
+                <span class="category-badge">Web Portofolio</span>
+              </div>
+              <h3 class="project-title">Portofolio Web</h3>
+              <p class="project-desc">
+                Repositori situs web portofolio pribadi yang menampilkan profil, latar belakang studi, dan informasi kontak.
+              </p>
+              <ul class="project-stack">
+                <li class="stack-item">HTML</li>
+                <li class="stack-item">CSS</li>
+                <li class="stack-item">JavaScript</li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/raffiahmadd616-coder/portofolio-web" target="_blank" rel="noopener noreferrer" class="action-link">
+                <svg class="action-icon" aria-hidden="true" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                <span>Repositori GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="praktikum">
+            <div>
+              <div class="project-meta-row">
+                <span class="category-badge">Praktikum Kuliah</span>
+              </div>
+              <h3 class="project-title">Tugas Praktikum Web</h3>
+              <p class="project-desc">
+                Repositori kumpulan tugas dan latihan praktikum pemrograman web dalam perkuliahan Teknik Informatika.
+              </p>
+              <ul class="project-stack">
+                <li class="stack-item">HTML</li>
+                <li class="stack-item">CSS</li>
+                <li class="stack-item">JavaScript</li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/raffiahmadd616-coder/Tugas_PrakWeb" target="_blank" rel="noopener noreferrer" class="action-link">
+                <svg class="action-icon" aria-hidden="true" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                <span>Repositori GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="study" class="section section-study" aria-labelledby="study-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="study-title">Pendidikan</h2>
+          <p>Latar belakang pendidikan yang baru saya pelajari.</p>
+        </header>
+
+        <div class="study-grid">
+          <div>
+            <h3 class="study-col-title">Pendidikan Formal</h3>
+            <article class="education-card">
+              <div class="study-institution">Mahasiswa S1 Informatika</div>
+              <div class="study-degree">Rekayasa Perangkat Lunak</div>
+              <div class="study-period">Periode akademik 2025 - sekarang</div>
+              <p>
+                Latar belakang pendidikan dan mata kuliah yang sedang dipelajari.
+              </p>
+              <ul class="curriculum-list">
+                <li>Pemrograman Web</li>
+              </ul>
+            </article>
+          </div>
+
+          <div>
+            <h3 class="study-col-title">Catatan Belajar</h3>
+            <div class="research-trail">
+              <article class="research-item">
+                <div class="research-header">
+                  <span class="research-id">CTT-01</span>
+                  <time class="research-date" datetime="2026-03">2025-2026</time>
+                </div>
+                <h4 class="research-title">Dasar Pemrograman Web</h4>
+                <p class="research-finding">
+                  Mempelajari cara menyusun halaman dengan HTML, CSS, dan JavaScript.
+                </p>
+              </article>
+
+              <article class="research-item">
+                <div class="research-header">
+                  <span class="research-id">CTT-02</span>
+                  <time class="research-date" datetime="2025-11">2025-2026</time>
+                </div>
+                <h4 class="research-title">Desain UI/UX</h4>
+                <p class="research-finding">
+                  Mempelajari perancangan tampilan yang nyaman digunakan.
+                </p>
+              </article>
+
+              <article class="research-item">
+                <div class="research-header">
+                  <span class="research-id">CTT-03</span>
+                  <time class="research-date" datetime="2025-06">2025-2026</time>
+                </div>
+                <h4 class="research-title">Basis Data</h4>
+                <p class="research-finding">
+                  Mempelajari cara menyimpan dan mengelola data.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="contact-title">Kontak</h2>
+          <p>menerima kritik dan saran.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Nama</label>
+              <input type="text" id="contact-name" name="name" class="form-control" autocomplete="name" required placeholder=>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Alamat Email</label>
+              <input type="email" id="contact-email" name="email" class="form-control" autocomplete="email" required placeholder=>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Pesan</label>
+              <textarea id="contact-message" name="message" class="form-control" rows="5" required placeholder=></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contact-submit">
+              Kirim Pesan
+            </button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="contact-sidebar">
+            <div class="contact-card">
+              <ul class="contact-entry-list">
+                <li class="contact-entry">
+                  <span class="entry-title">Alamat Gmail</span>
+                  <div class="email-copy-wrap">
+                    <a href="mailto:raffiahmadd616@gmail.com" class="entry-val" id="email-address-text">raffiahmadd616@gmail.com</a>
+                    <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" aria-label="Salin alamat surel ke papan klip">
+                      Salin
+                    </button>
+                  </div>
+                </li>
+
+                <li class="contact-entry">
+                  <span class="entry-title">Lokasi</span>
+                  <span class="entry-val">Sleman, Yogyakarta, Indonesia</span>
+                </li>
+
+                <li class="contact-entry">
+                  <span class="entry-title">Saluran Repositori</span>
+                  <div class="channels-row">
+                    <a href="https://github.com/raffiahmadd616-coder" target="_blank" rel="noopener noreferrer" class="channel-link" aria-label="Profil GitHub Raffiahmadd616-coder!">
+                      <svg class="action-icon" aria-hidden="true" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                      </svg>
+                      <span>GitHub</span>
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-copy">
+        &copy; 2026 Rafi Ahmad Karunianto.
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
